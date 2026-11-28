@@ -1,0 +1,18 @@
+# HJSON?? Yeah, JSON but with comments :=)
+name: "mxm"
+displayName: "MXM: Mindustry X Maps"
+author: "zion8992"
+description: '''
+[#ffdc7d[]]Want more mindustry maps to play in??[clear[]]
+
+[#ff9655[]]>> DOWNLOAD NOW! <<[clear[]]
+
+[white[]]
+This mod adds over [red[]]1 [white[]]maps to Mindustry, focusing mainly on planets like [blue[]]Serpulo[white[]] and [orange[]]Erikir[white[].
+
+[#ffd971[]]★ Star[clear[]] [white[]]at [#849aff[]]github.com/zion8992/mxm
+'''
+version: "8.0"
+minGameVersion: "160.0"
+dependencies: [ ]
+hidden: false
