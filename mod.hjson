@@ -3,16 +3,16 @@ name: "mxm"
 displayName: "MXM: Mindustry X Maps"
 author: "zion8992"
 description: '''
-[#ffdc7d[]]Want more mindustry maps to play in??[clear[]]
+Want more mindustry maps to play in? Want more experiences with friends??
+Well [salmon[]]THIS MOD IS FOR YOU[white[]].
 
-[#ff9655[]]>> DOWNLOAD NOW! <<[clear[]]
+[#ff9655[]]>> INSTALL TODAY! <<[clear[]]
 
-[white[]]
-This mod adds over [red[]]1 [white[]]maps to Mindustry, focusing mainly on planets like [blue[]]Serpulo[white[]] and [orange[]]Erikir[white[].
+[white[]]This mod adds over [red[]]1 [white[]]maps to Mindustry, focusing mainly on planets like [sky[]]Serpulo[white[]] and [gold[]]Erikir[white[]].
 
 [#ffd971[]]★ Star[clear[]] [white[]]at [#849aff[]]github.com/zion8992/mxm
 '''
-version: "8.0"
+version: "1.0"
 minGameVersion: "160.0"
 dependencies: [ ]
 hidden: false
